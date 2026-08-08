@@ -1,0 +1,68 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# FastAPI / local runtime
+*.log
+logs/
+
+# Supabase local development
+supabase/.branches/
+supabase/.temp/
+
+# GIS and raster processing outputs
+data/raw/
+data/processed/
+data/tmp/
+*.tif
+*.tiff
+*.vrt
+*.aux.xml
+*.ovr
+*.nc
+*.hdf
+
+# ML artifacts
+models/*.pkl
+models/*.joblib
+models/*.onnx
+mlruns/
+
+# Flutter / Dart, for later mobile app
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+coverage/
+
+# Node / frontend, for later dashboard
+node_modules/
+.next/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
